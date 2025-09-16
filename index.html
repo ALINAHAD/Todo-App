@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/fac54f0bd8.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+
+
+
+    <header>
+        <div class="top-container">
+            <div class="top-contents">
+            <h2>Take Sprint</h2>
+            <div class="log-sin">
+                <button class="log">Login</button>
+                <button class="sin">SignUp</button>
+            </div>
+        </div>
+        </div>
+    </header>
+    <body>
+    <div class="todos-body-bg-container">
+        <div class="content-wrapper">
+        <h1 class="todos-heading">Turn Your Plans Into Actions</h1>
+        <div class="body-contents">
+        <img src="images/Todo-Image.jpg" class="todo-img" alt="todo img" />
+        <div class="task-container">
+            <h1 class="create-task-heading">
+                 Create <span class="create-task-heading-subpart">Task</span>
+            </h1>
+            <input type="text" id="todoUserInput" class="todo-user-input" placeholder="What needs to be done?" />
+            
+            <button class="button" id="addTodoButton">Add</button>
+            <hr class="line-style"/>
+            <h1 class="todo-items-heading">
+                My <span class="todo-items-heading-subpart">Tasks</span>
+            </h1>
+            <ul class="todo-items-container" id="todoItemsContainer"></ul>
+            <!-- <div class="del-edit-priority-container">
+                <button class="btn btn-danger" id="deleteAllButton">Delete</button>
+                <button class="btn btn-warning" id="editButton">Edit</button>
+                <select id="prioritySelect" class="priority-select">
+                    <option value="" disabled selected>Set Priority</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div> -->
+            <div class="save-deleteAll-button-container">
+            <button class='btn btn-primary mt-4' id="saveTodoButton">Save</button>
+            <button class='btn btn-danger mt-4' id="deleteAllButton" style="outline: 3px solid #010917;">Delete All</button>
+            </div>
+        </div>
+        
+        </div>
+        <p class="note">Note: Your tasks will be saved in your browser's local storage. They will persist even if you close or refresh the page. So make sure to save after each and every change that you make.</p>
+        </div>
+
+        
+    </div>
+    <script src="./script.js"></script>
+</body>
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">Developed by Alinahad</p>
+            <p class="footer-text">© 2025 Todo App. All rights reserved.</p>
+            
+        </div>
+    </footer>
+</html>
